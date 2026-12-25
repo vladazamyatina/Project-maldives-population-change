@@ -34,6 +34,7 @@ Population, employment and education data are obtained from the Maldives Bureau 
 - `maldives_analysis.ipynb` — Python analysis
 - `requirements.txt` — required libraries
 - `README.md` — project description
+- `Maldives_article.pdf` — research article
 
 ## Reproducibility
 
